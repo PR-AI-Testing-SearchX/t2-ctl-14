@@ -49,7 +49,7 @@ full = ["std", "pool", "arena", "cache", "stats", "budget", "monitoring", "loggi
 [dependencies]
 # Collections
 crossbeam-queue = { version = "0.3", optional = true, default-features = false }
-hashbrown = { version = "0.16.1", optional = true, default-features = false }
+hashbrown = { version = "0.17.2", optional = true, default-features = false }
 dashmap = { workspace = true, optional = true }
 
 # Core dependencies
